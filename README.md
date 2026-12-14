@@ -1,6 +1,6 @@
 # RISTA: Post-Training a Reasoning Model into a Cyber Threat Intelligence Generalist
 
-Naufal Suryanto, Pengfei Li, Sicheng Zhang, Muzammal Naseer  
+Naufal Suryanto, Muzammal Naseer  
 RISys-Lab, Khalifa University, UAE  
 [White Circle Halo Competition](https://whitecircle.com/halo/competition), track ft-gemma. Trained with Halo 1.3.0.
 
@@ -332,7 +332,7 @@ Our code, training configs, data pipelines, and evaluation harness (separate fro
 ```bibtex
 @misc{suryanto2026rista,
   title={RISTA: Post-Training a Reasoning Model into a Cyber Threat Intelligence Generalist},
-  author={Suryanto, Naufal and Li, Pengfei and Zhang, Sicheng and Naseer, Muzammal},
+  author={Suryanto, Naufal and Naseer, Muzammal},
   year={2026},
   institution={RISys-Lab, Khalifa University},
   url={https://github.com/RISys-Lab/RISTA}
